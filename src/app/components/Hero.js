@@ -259,7 +259,7 @@ export default function Hero() {
         >
           {[
             { value: "1+", label: "Years Experience" },
-            { value: "10+", label: "Projects" },
+            { value: "1+", label: "Projects" },
             { value: "95%", label: "Client Satisfaction" }
           ].map((stat, index) => (
             <motion.div
