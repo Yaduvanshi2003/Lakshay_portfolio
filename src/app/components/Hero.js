@@ -140,7 +140,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.1, duration: 0.6 }}
         >
-          Senior Full Stack Developer
+          Full Stack Developer
         </motion.h2>
 
         <motion.h1
