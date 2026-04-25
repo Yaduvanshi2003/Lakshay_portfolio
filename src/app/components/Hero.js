@@ -259,7 +259,7 @@ export default function Hero() {
         >
           {[
             { value: "1+", label: "Years Experience" },
-            { value: "1+", label: "Projects" },
+            { value: "10+", label: "Projects" },
             { value: "95%", label: "Client Satisfaction" }
           ].map((stat, index) => (
             <motion.div
@@ -316,7 +316,7 @@ export default function Hero() {
             }}
           >
             <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 flex items-center justify-center">
-              <span className="text-gray-900 text-sm sm:text-base font-bold">4+</span>
+              <span className="text-gray-900 text-sm sm:text-base font-bold">1+</span>
             </div>
           </motion.div>
 
